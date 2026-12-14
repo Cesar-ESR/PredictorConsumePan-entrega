@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-12-15",
+  "panaderia_id": "demo-001",
+  "modelo_version": "xgb-mock-0",
+  "generado_en": "2026-12-15T03:00:00-06:00",
+  "recomendaciones": [
+    {
+      "producto_id": "concha",
+      "nombre": "Concha",
+      "nombre_plural": "conchas",
+      "piezas": 44,
+      "pred": 48.2,
+      "rango": {
+        "p10": 26,
+        "p90": 76
+      },
+      "decision": {
+        "costo_faltante": 2.5,
+        "costo_sobrante": 2.5,
+        "proporcion_critica": 0.5,
+        "percentil_usado": 50.0,
+        "factor": 0.911,
+        "topado": null
+      },
+      "costos_fuente": "entrevista",
+      "motivos": [
+        {
+          "codigo": "dia_semana",
+          "efecto": "baja",
+          "detalle": "martes"
+        },
+        {
+          "codigo": "quincena",
+          "efecto": "sube",
+          "detalle": "día 15"
+        }
+      ]
+    },
+    {
+      "producto_id": "bolillo",
+      "nombre": "Bolillo",
+      "nombre_plural": "bolillos",
+      "piezas": 145,
+      "pred": 120.0,
+      "rango": {
+        "p10": 92,
+        "p90": 152
+      },
+      "decision": {
+        "costo_faltante": 2.5,
+        "costo_sobrante": 0.5,
+        "proporcion_critica": 0.833,
+        "percentil_usado": 83.3,
+        "factor": 1.205,
+        "topado": null
+      },
+      "costos_fuente": "entrevista",
+      "motivos": [
+        {
+          "codigo": "quincena",
+          "efecto": "sube",
+          "detalle": "día 15"
+        }
+      ]
+    },
+    {
+      "producto_id": "cuernito",
+      "nombre": "Cuernito",
+      "nombre_plural": "cuernitos",
+      "piezas": 29,
+      "pred": 27.5,
+      "rango": {
+        "p10": 14,
+        "p90": 41
+      },
+      "decision": {
+        "costo_faltante": 4.5,
+        "costo_sobrante": 2.5,
+        "proporcion_critica": 0.643,
+        "percentil_usado": 64.3,
+        "factor": 1.038,
+        "topado": null
+      },
+      "costos_fuente": "aproximado",
+      "motivos": []
+    },
+    {
+      "producto_id": "dona",
+      "nombre": "Dona",
+      "nombre_plural": "donas",
+      "piezas": 37,
+      "pred": 31.0,
+      "rango": {
+        "p10": 7,
+        "p90": 54
+      },
+      "decision": {
+        "costo_faltante": 4.5,
+        "costo_sobrante": 2.5,
+        "proporcion_critica": 0.643,
+        "percentil_usado": 64.3,
+        "factor": 1.172,
+        "topado": null
+      },
+      "costos_fuente": "entrevista",
+      "motivos": [
+        {
+          "codigo": "agotado_reciente",
+          "efecto": "sube",
+          "detalle": "se acabaron ayer a las 11:00"
+        }
+      ]
+    },
+    {
+      "producto_id": "polvoron",
+      "nombre": "Polvorón",
+      "nombre_plural": "polvorones",
+      "piezas": 20,
+      "pred": 18.4,
+      "rango": {
+        "p10": 4,
+        "p90": 30
+      },
+      "decision": {
+        "costo_faltante": 4.5,
+        "costo_sobrante": 2.5,
+        "proporcion_critica": 0.643,
+        "percentil_usado": 64.3,
+        "factor": 1.067,
+        "topado": null
+      },
+      "costos_fuente": "aproximado",
+      "motivos": [
+        {
+          "codigo": "dia_semana",
+          "efecto": "baja",
+          "detalle": "martes"
+        }
+      ]
+    }
+  ],
+  "mensaje": {
+    "texto": "Hoy martes hornea 44 conchas, 145 bolillos, 29 cuernitos, 37 donas y 20 polvorones. Las donas se acabaron ayer a las 11:00; por eso hoy van más. Es quincena (día 15): la gente compra más pan.",
+    "origen": "bedrock"
+  }
+}

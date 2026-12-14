@@ -1,0 +1,5 @@
+# Finales de línea LF en el repo para todos (Windows, Mac, Linux)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary

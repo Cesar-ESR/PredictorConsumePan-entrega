@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prediction.schema.json",
+  "title": "Pronóstico diario de demanda por panadería",
+  "description": "Lo que el pipeline de ML (SageMaker) entrega al backend para un día y una panadería.",
+  "type": "object",
+  "required": ["fecha", "panaderia_id", "modelo_version", "generado_en", "predicciones"],
+  "additionalProperties": false,
+  "properties": {
+    "fecha": {
+      "description": "Día para el que se pronostica (hora local de México).",
+      "type": "string",
+      "format": "date"
+    },
+    "panaderia_id": { "type": "string", "minLength": 1 },
+    "modelo_version": {
+      "description": "Identificador del modelo entrenado (p. ej. nombre del training job).",
+      "type": "string",
+      "minLength": 1
+    },
+    "generado_en": { "type": "string", "format": "date-time" },
+    "predicciones": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/prediccion" }
+    }
+  },
+  "$defs": {
+    "prediccion": {
+      "type": "object",
+      "required": ["producto_id", "pred", "factores_pct", "motivos"],
+      "additionalProperties": false,
+      "properties": {
+        "producto_id": {
+          "description": "Debe existir en products.json.",
+          "type": "string",
+          "minLength": 1
+        },
+        "pred": {
+          "description": "Demanda pronosticada en piezas (pronóstico puntual).",
+          "type": "number",
+          "minimum": 0
+        },
+        "factores_pct": {
+          "description": "Percentiles del factor de backtesting (real / predicho) para este producto. Demanda en el percentil q ≈ pred × factores_pct[q]. Deben ir en orden no decreciente.",
+          "type": "object",
+          "required": ["p05", "p10", "p15", "p20", "p25", "p30", "p35", "p40", "p45", "p50",
+                       "p55", "p60", "p65", "p70", "p75", "p80", "p85", "p90", "p95"],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^p(05|[1-9][05])$": { "type": "number", "minimum": 0 }
+          }
+        },
+        "motivos": {
+          "description": "Por qué el pronóstico de hoy es distinto. Lista vacía si es un día normal.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/motivo" }
+        }
+      }
+    },
+    "motivo": {
+      "type": "object",
+      "required": ["codigo", "efecto"],
+      "additionalProperties": false,
+      "properties": {
+        "codigo": {
+          "type": "string",
+          "enum": [
+            "dia_semana",
+            "quincena",
+            "festivo",
+            "temporada",
+            "vacaciones_escolares",
+            "clima",
+            "tendencia_reciente",
+            "agotado_reciente"
+          ]
+        },
+        "efecto": {
+          "description": "Dirección del efecto sobre la demanda.",
+          "type": "string",
+          "enum": ["sube", "baja"]
+        },
+        "detalle": {
+          "description": "Dato concreto para el mensaje, p. ej. 'martes', 'día 15', 'rosca de reyes'.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

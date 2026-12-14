@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=3.2,<3.3
+jsonschema>=4.23
+matplotlib>=3.9
+holidays>=0.60,<0.110
+boto3[crt]>=1.40

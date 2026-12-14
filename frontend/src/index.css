@@ -1,0 +1,237 @@
+/* ===== Tokens: un solo radio, una sola escala de letra ===== */
+:root {
+  --fondo: #f1e0b5;          /* trigo */
+  --superficie: #f8eed6;     /* crema: tarjetas y mensaje (sin blanco puro) */
+  --superficie-2: #efdfb8;   /* chips y pista de la barra */
+  --texto: #463626;          /* café oscuro, no negro */
+  --texto-suave: #5a4730;
+  --linea: #c9a663;          /* línea de las pestañas */
+  --seleccion-texto: #6b3510;
+  --borde: #dfc68f;
+  --pan: #a3561a;
+  --pan-claro: #f3dfb6;
+  --sube: #2f6f45;
+  --baja: #a33f22;
+
+  --radio: 10px;
+
+  --t-sm: 0.875rem;  /* etiquetas, chips, notas */
+  --t-base: 1rem;    /* texto normal */
+  --t-lg: 1.25rem;   /* subtítulos y nombres */
+  --t-xl: 2rem;      /* título de cada pantalla */
+  --t-cifra: 3rem;   /* solo el número de piezas */
+
+  --ancho: 1080px;
+  --margen: 24px;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+h1, h2, p, dl, dd, blockquote { margin: 0; }
+button { font: inherit; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--fondo) url('/trigo-patron.svg') repeat;
+}
+
+/* Espigas decorativas en esquinas opuestas, detrás de todo */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  width: 300px;
+  height: 410px;
+  background: url('/trigo-manojo.svg') no-repeat center / contain;
+  opacity: 0.35;
+  pointer-events: none;
+}
+body::before { right: -40px; bottom: -30px; }
+body::after { left: -40px; bottom: -30px; transform: scaleX(-1); opacity: 0.25; }
+#root { position: relative; z-index: 0; }
+
+/* Contenedor común: cabecera, pestañas y ventana comparten bordes */
+.contenedor { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen) 56px; }
+
+/* ===== Cabecera: marca a la izquierda, aviso de datos a la derecha ===== */
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0 16px; }
+.marca { font-size: var(--t-sm); font-weight: 600; color: var(--texto-suave); }
+.etiqueta-prueba { font-size: var(--t-sm); color: var(--texto-suave); }
+
+/* ===== Pestañas sobre el fondo, sin recuadro =====
+   Una línea corre bajo las pestañas; la activa tiene borde arriba y a los
+   lados y corta esa línea, así sigue viéndose unida a su sección. */
+.pestanas { display: flex; align-items: flex-end; overflow-x: auto; scrollbar-width: none; }
+.pestanas::after { content: ''; flex: 1; border-bottom: 1px solid var(--linea); }
+.pestana {
+  display: inline-flex; align-items: center; gap: 8px; flex: none;
+  padding: 10px 18px;
+  border: 1px solid transparent; border-bottom-color: var(--linea);
+  border-radius: var(--radio) var(--radio) 0 0;
+  background: none; color: var(--texto-suave); cursor: pointer;
+}
+.pestana:hover { color: var(--texto); background: rgb(255 250 239 / 0.35); }
+.pestana[aria-current='page'] {
+  border-color: var(--linea); border-bottom-color: transparent;
+  color: var(--seleccion-texto); font-weight: 600; background: none;
+}
+.pestana-logo { width: 20px; height: 20px; flex: none; }
+
+.ventana { padding-top: 28px; }
+
+/* ===== Piezas comunes ===== */
+.titulo-pagina { font-size: var(--t-xl); font-weight: 700; line-height: 1.2; }
+.encabezado { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.antetitulo { color: var(--texto); font-weight: 600; margin-bottom: 4px; }
+.antetitulo::first-letter { text-transform: uppercase; }
+.intro { color: var(--texto-suave); margin: 8px 0 24px; max-width: 70ch; }
+.nota { margin-top: 24px; font-size: var(--t-sm); color: var(--texto-suave); }
+.estado { padding: 48px 0; text-align: center; color: var(--texto-suave); }
+/* Aviso cuando no hay recomendación: centrado, con una espiga y el mismo botón de siempre */
+.aviso {
+  max-width: 520px; margin: 24px auto; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px 24px;
+}
+.aviso-espiga { width: 72px; height: 24px; margin-bottom: 8px; }
+.aviso-titulo { font-size: var(--t-lg); font-weight: 700; }
+.aviso-texto { color: var(--texto-suave); margin-bottom: 8px; }
+.panel {
+  background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio);
+  padding: 20px;
+}
+.boton {
+  font-weight: 600; border: 1px solid var(--pan); color: var(--pan); background: var(--superficie);
+  padding: 8px 16px; border-radius: var(--radio); cursor: pointer;
+}
+.boton:hover { background: var(--pan-claro); }
+/* Lista con una espiga de trigo acostada como viñeta */
+.lista-simple { list-style: none; margin: 0; padding: 0; }
+.lista-simple li { position: relative; padding-left: 48px; }
+.lista-simple li + li { margin-top: 12px; }
+.lista-simple li::before {
+  content: ''; position: absolute; left: 0; top: 6px;   /* centrada en la primera línea */
+  width: 36px; height: 12px;
+  background: url('/trigo-espiga.svg') no-repeat center / contain;
+}
+
+/* ===== Resultados ===== */
+.subtitulo { font-size: var(--t-lg); font-weight: 700; line-height: 1.3; }
+.bloque { margin-top: 24px; }
+.bloque .subtitulo { margin-bottom: 16px; }
+.kpis {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.kpi { display: flex; flex-direction: column; gap: 4px; }
+.kpi-etiqueta { font-weight: 600; }
+.kpi-valor { font-size: var(--t-cifra); font-weight: 700; line-height: 1.1; color: var(--pan); }
+.kpi-detalle { color: var(--texto-suave); font-size: var(--t-sm); }
+/* Barras con énfasis: el copiloto en color pan, el resto en gris trigo (validado; valores siempre escritos) */
+.perdidas { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.perdida-fila {
+  display: grid; grid-template-columns: minmax(120px, 190px) 1fr auto; align-items: center; gap: 12px;
+  padding: 6px 8px; border-radius: var(--radio); cursor: default;
+}
+.perdida-fila:hover, .perdida-fila:focus-visible { background: var(--superficie-2); outline: none; }
+.perdida-nombre { font-size: var(--t-sm); }
+.perdida-fila-destacada .perdida-nombre, .perdida-fila-destacada .perdida-valor { font-weight: 700; }
+.perdida-pista { height: 20px; display: flex; align-items: center; }
+.perdida-barra { display: block; height: 20px; background: #b9a27a; border-radius: 0 4px 4px 0; }
+.perdida-fila-destacada .perdida-barra { background: var(--pan); }
+.perdida-valor { font-size: var(--t-sm); font-variant-numeric: tabular-nums; min-width: 72px; text-align: right; }
+@media (max-width: 560px) {
+  .perdida-fila { grid-template-columns: 1fr auto; row-gap: 4px; }
+  .perdida-pista { grid-column: 1 / -1; grid-row: 2; }
+}
+.perdida-detalle { margin-top: 12px; font-size: var(--t-sm); color: var(--texto-suave); }
+.tabla-datos { margin-top: 12px; font-size: var(--t-sm); overflow-x: auto; }
+.tabla-datos summary { cursor: pointer; color: var(--pan); font-weight: 600; }
+.tabla-datos table { margin-top: 8px; border-collapse: collapse; width: 100%; }
+.tabla-datos th, .tabla-datos td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--borde); }
+.tabla-datos td + td, .tabla-datos th + th { text-align: right; font-variant-numeric: tabular-nums; }
+.nota a { color: var(--pan); }
+
+/* ===== Cómo funciona ===== */
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.paso { display: flex; gap: 16px; align-items: flex-start; }
+.paso-numero {
+  flex: none; width: 36px; height: 36px; display: grid; place-items: center;
+  background: var(--pan); color: var(--superficie); font-weight: 700; border-radius: var(--radio);
+}
+.paso-cuerpo { display: flex; flex-direction: column; gap: 6px; }
+.paso-hora { color: var(--pan); }
+.paso-texto { color: var(--texto-suave); max-width: 70ch; }
+.servicios { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.servicio {
+  font-size: var(--t-sm); font-weight: 600; padding: 2px 10px;
+  background: var(--pan-claro); color: var(--seleccion-texto); border-radius: var(--radio);
+}
+
+/* ===== Hoja del día ===== */
+.mensaje {
+  margin: 24px 0 0; padding: 16px 20px; font-size: var(--t-lg);
+  background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid var(--pan);
+  border-radius: var(--radio);
+}
+.tarjetas {
+  list-style: none; padding: 0; margin: 24px 0 0;
+  display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+.tarjeta { display: flex; flex-direction: column; gap: 4px; padding: 16px; }
+.tarjeta-piezas { font-size: var(--t-cifra); font-weight: 700; line-height: 1; color: var(--pan); font-variant-numeric: tabular-nums; }
+.tarjeta-nombre { font-size: var(--t-lg); font-weight: 600; text-transform: capitalize; }
+.tarjeta-detalle { color: var(--texto-suave); font-size: var(--t-sm); }
+.aviso-topado { font-size: var(--t-sm); font-weight: 600; color: var(--pan); }
+
+.motivos { list-style: none; padding: 0; margin: auto 0 0; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.motivo { font-size: var(--t-sm); padding: 2px 8px; border-radius: var(--radio); background: var(--superficie-2); }
+.motivo-sube { color: var(--sube); }
+.motivo-baja { color: var(--baja); }
+.motivos-vacio { margin-top: auto; padding-top: 8px; font-size: var(--t-sm); color: var(--texto-suave); }
+
+/* ===== ¿Por qué ese número? ===== */
+.leyendas { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 16px; font-size: var(--t-sm); color: var(--texto-suave); }
+.leyenda { display: inline-flex; align-items: center; gap: 8px; }
+.leyenda::before { content: ''; display: inline-block; width: 16px; height: 10px; border-radius: var(--radio); }
+.leyenda-rango::before { background: var(--pan-claro); border: 1px solid var(--pan); }
+.leyenda-pred::before { width: 4px; height: 16px; background: var(--texto-suave); }
+.leyenda-hornear::before { width: 4px; height: 16px; background: var(--pan); }
+
+.lista-porque { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+.porque { display: grid; gap: 12px; }
+.porque h2 { font-size: var(--t-lg); font-weight: 600; text-transform: capitalize; }
+.porque-datos { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.porque-datos dt { font-size: var(--t-sm); color: var(--texto-suave); }
+.porque-datos dd { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Barra de rango */
+.barra { position: relative; height: 44px; }
+.barra-pista,
+.barra-rango { position: absolute; top: 12px; height: 10px; border-radius: var(--radio); }
+.barra-pista { left: 0; right: 0; background: var(--superficie-2); }
+.barra-rango { background: var(--pan-claro); border: 1px solid var(--pan); }
+.barra-marca { position: absolute; top: 5px; width: 4px; height: 24px; transform: translateX(-50%); border-radius: var(--radio); }
+.barra-pred { background: var(--texto-suave); }
+.barra-hornear { background: var(--pan); }
+.barra-etq { position: absolute; top: 28px; transform: translateX(-50%); font-size: var(--t-sm); color: var(--texto-suave); }
+
+/* ===== Impresión: solo la hoja, en grande y sin adornos ===== */
+@media print {
+  .no-imprimir { display: none !important; }
+  body { background: #fff; }
+  body::before, body::after { display: none; }
+  .contenedor { padding: 0; max-width: none; }
+  .ventana { padding: 0; }
+  .titulo-pagina { font-size: 30pt; }
+  .tarjetas { grid-template-columns: repeat(2, 1fr); }
+  .panel { break-inside: avoid; border-color: #999; background: #fff; }
+  .tarjeta-piezas { font-size: 48pt; color: #000; }
+  .tarjeta-nombre { font-size: 20pt; }
+  .mensaje { background: #fff; border-color: #999; border-left-color: #000; font-size: 14pt; }
+}

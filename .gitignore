@@ -1,0 +1,48 @@
+# --- Secretos (el repo será público) ---
+.env
+.env.*
+!.env.example
+*.pem
+credentials*
+.aws/
+
+# --- Datos (pesados y/o privados: notas de panaderías reales) ---
+data/
+*.parquet
+*.csv
+!contracts/examples/*.csv
+model.tar.gz
+*.joblib
+*.pkl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+build/
+.amplify/
+amplify/team-provider-info.json
+
+# --- AWS SAM ---
+.aws-sam/
+samconfig.toml
+
+# --- Configuración personal de agentes de IA ---
+AGENTS.md
+CLAUDE.local.md
+.claude/settings.local.json
+.cursor/
+.kiro/
+
+# --- Editor / SO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

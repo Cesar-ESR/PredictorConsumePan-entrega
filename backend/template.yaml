@@ -1,0 +1,160 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Calcula la recomendación diaria de producción de pan.
+
+Parameters:
+  SageMakerEndpointName:
+    Type: String
+    Default: predictor-pan
+    AllowedPattern: '[a-zA-Z0-9](-*[a-zA-Z0-9])*'
+    MaxLength: 63
+  FrontendOrigin:
+    Type: String
+    Default: http://localhost:5173
+  BedrockModelId:
+    Type: String
+    Default: amazon.nova-lite-v1:0
+    AllowedPattern: '[a-z][a-z0-9-]*\.[a-z0-9][a-z0-9.:-]*'
+  PanaderiaDemoId:
+    Type: String
+    Default: demo-001
+    MinLength: 1
+  HistorialBucket:
+    Type: String
+    Default: ''
+    Description: Bucket con historial/{panaderia_id}.json. Vacío usa el bucket del stack de ML (predictor-pan-CUENTA-REGION).
+
+Conditions:
+  HistorialBucketPorDefecto: !Equals [!Ref HistorialBucket, '']
+
+Resources:
+  CatalogoLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      ContentUri: ../contracts/
+      CompatibleRuntimes:
+        - python3.12
+
+  RecomendacionesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: panaderia_id
+          AttributeType: S
+        - AttributeName: sk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: panaderia_id
+          KeyType: HASH
+        - AttributeName: sk
+          KeyType: RANGE
+
+  RecomendacionesApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      DefinitionBody:
+        openapi: 3.0.1
+        info:
+          title: Recomendaciones de horneado
+          version: '1.0'
+        paths: {}
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref FrontendOrigin
+        AllowMethods:
+          - GET
+
+  CalcularHorneadoFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: newsvendor.lambda_handler
+      Runtime: python3.12
+      Timeout: 5
+      Layers:
+        - !Ref CatalogoLayer
+
+  PronosticarYCalcularFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: recomendaciones.publicar_recomendacion
+      Runtime: python3.12
+      Timeout: 90
+      Layers:
+        - !Ref CatalogoLayer
+      Environment:
+        Variables:
+          SAGEMAKER_ENDPOINT_NAME: !Ref SageMakerEndpointName
+          RECOMENDACIONES_TABLE: !Ref RecomendacionesTable
+          BEDROCK_MODEL_ID: !Ref BedrockModelId
+          HISTORIAL_BUCKET: !If
+            - HistorialBucketPorDefecto
+            - !Sub 'predictor-pan-${AWS::AccountId}-${AWS::Region}'
+            - !Ref HistorialBucket
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: sagemaker:InvokeEndpoint
+              Resource: !Sub 'arn:${AWS::Partition}:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint/${SageMakerEndpointName}'
+            - Effect: Allow
+              Action: bedrock:InvokeModel
+              Resource: !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}::foundation-model/${BedrockModelId}'
+            - Effect: Allow
+              Action:
+                - dynamodb:PutItem
+                - dynamodb:GetItem
+                - dynamodb:UpdateItem
+              Resource: !GetAtt RecomendacionesTable.Arn
+            - Effect: Allow
+              Action: s3:GetObject
+              Resource: !If
+                - HistorialBucketPorDefecto
+                - !Sub 'arn:${AWS::Partition}:s3:::predictor-pan-${AWS::AccountId}-${AWS::Region}/historial/*'
+                - !Sub 'arn:${AWS::Partition}:s3:::${HistorialBucket}/historial/*'
+      Events:
+        # Cada madrugada publica la recomendación del día para la panadería de la demo.
+        DisparoDiario:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: cron(0 3 * * ? *)
+            ScheduleExpressionTimezone: America/Mexico_City
+            Input: !Sub '{"panaderia_id": "${PanaderiaDemoId}"}'
+            RetryPolicy:
+              MaximumRetryAttempts: 2
+              MaximumEventAgeInSeconds: 3600
+
+  ObtenerRecomendacionFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: recomendaciones.obtener_recomendacion
+      Runtime: python3.12
+      Timeout: 5
+      Environment:
+        Variables:
+          RECOMENDACIONES_TABLE: !Ref RecomendacionesTable
+          PANADERIA_DEMO_ID: !Ref PanaderiaDemoId
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: dynamodb:GetItem
+              Resource: !GetAtt RecomendacionesTable.Arn
+              Condition:
+                ForAllValues:StringEquals:
+                  dynamodb:LeadingKeys:
+                    - !Ref PanaderiaDemoId
+      Events:
+        Recomendacion:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref RecomendacionesApi
+            Method: GET
+            Path: /recomendacion
+
+Outputs:
+  RecomendacionesApiUrl:
+    Value: !Sub 'https://${RecomendacionesApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}'

@@ -1,0 +1,10 @@
+{
+  "_nota": "Precios de la entrevista a una panadería de barrio (13-dic-2026). Costo por pieza según la entrevista: pan blanco ≈ $0.50, pan dulce $2–3 (se usa 2.5). Cuernito y polvorón no estaban en la lista: se aproximan con la oreja y el pan relleno ($7). Recuperación del sobrante: 0 (no se reportó reventa). Montos en MXN por pieza.",
+  "productos": [
+    { "producto_id": "concha",   "nombre": "Concha",   "nombre_plural": "conchas",    "precio": 5.0, "costo": 2.5, "recuperacion_sobrante": 0.0, "fuente": "entrevista" },
+    { "producto_id": "bolillo",  "nombre": "Bolillo",  "nombre_plural": "bolillos",   "precio": 3.0, "costo": 0.5, "recuperacion_sobrante": 0.0, "fuente": "entrevista" },
+    { "producto_id": "cuernito", "nombre": "Cuernito", "nombre_plural": "cuernitos",  "precio": 7.0, "costo": 2.5, "recuperacion_sobrante": 0.0, "fuente": "aproximado" },
+    { "producto_id": "dona",     "nombre": "Dona",     "nombre_plural": "donas",      "precio": 7.0, "costo": 2.5, "recuperacion_sobrante": 0.0, "fuente": "entrevista" },
+    { "producto_id": "polvoron", "nombre": "Polvorón", "nombre_plural": "polvorones", "precio": 7.0, "costo": 2.5, "recuperacion_sobrante": 0.0, "fuente": "aproximado" }
+  ]
+}

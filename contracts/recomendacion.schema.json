@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "recomendacion.schema.json",
+  "title": "Recomendación diaria de horneado por panadería",
+  "description": "Lo que el backend (Lambda de horneado / API) entrega a la página web para un día y una panadería. Propuesta 02, aprobada por ambos el 2026-12-12.",
+  "type": "object",
+  "required": ["fecha", "panaderia_id", "modelo_version", "generado_en", "recomendaciones", "mensaje"],
+  "additionalProperties": false,
+  "properties": {
+    "fecha": { "description": "Día de la recomendación (hora local de México).", "type": "string", "format": "date" },
+    "panaderia_id": { "type": "string", "minLength": 1 },
+    "modelo_version": { "description": "Se copia del pronóstico.", "type": "string", "minLength": 1 },
+    "generado_en": { "description": "Se copia del pronóstico.", "type": "string", "format": "date-time" },
+    "recomendaciones": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/recomendacion" }
+    },
+    "mensaje": {
+      "description": "Texto para el panadero. null mientras no exista la Lambda de Bedrock.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["texto", "origen"],
+          "additionalProperties": false,
+          "properties": {
+            "texto": { "type": "string", "minLength": 1 },
+            "origen": {
+              "description": "bedrock si lo redactó el LLM; plantilla si Bedrock falló o el texto traía una cifra que no coincide con piezas.",
+              "enum": ["bedrock", "plantilla"]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "recomendacion": {
+      "type": "object",
+      "required": ["producto_id", "nombre", "nombre_plural", "piezas", "pred", "rango", "decision", "costos_fuente", "motivos"],
+      "additionalProperties": false,
+      "properties": {
+        "producto_id": { "type": "string", "minLength": 1 },
+        "nombre": { "description": "De products.json.", "type": "string", "minLength": 1 },
+        "nombre_plural": { "description": "De products.json.", "type": "string", "minLength": 1 },
+        "piezas": {
+          "description": "Cuántas hornear: ceil(pred × factor).",
+          "type": "integer",
+          "minimum": 0
+        },
+        "pred": { "description": "Pronóstico puntual de SageMaker, sin redondear.", "type": "number", "minimum": 0 },
+        "rango": {
+          "description": "Rango normal de venta: 8 de cada 10 días cae entre p10 y p90. pred × factores_pct.pXX, redondeado al entero más cercano.",
+          "type": "object",
+          "required": ["p10", "p90"],
+          "additionalProperties": false,
+          "properties": {
+            "p10": { "type": "integer", "minimum": 0 },
+            "p90": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "decision": {
+          "description": "Datos del cálculo newsvendor, para explicar el número.",
+          "type": "object",
+          "required": ["costo_faltante", "costo_sobrante", "proporcion_critica", "percentil_usado", "factor", "topado"],
+          "additionalProperties": false,
+          "properties": {
+            "costo_faltante": { "description": "Cu = precio − costo, en MXN por pieza.", "type": "number", "minimum": 0 },
+            "costo_sobrante": { "description": "Co = costo − recuperacion_sobrante, en MXN por pieza.", "type": "number", "minimum": 0 },
+            "proporcion_critica": { "description": "Cu / (Cu + Co), sin topar. 3 decimales.", "type": "number", "minimum": 0, "maximum": 1 },
+            "percentil_usado": { "description": "Percentil con el que se calculó, ya topado a 5–95. 1 decimal.", "type": "number", "minimum": 5, "maximum": 95 },
+            "factor": { "description": "Factor interpolado entre percentiles que se multiplicó por pred. 3 decimales.", "type": "number", "minimum": 0 },
+            "topado": {
+              "description": "null si el percentil cayó dentro de p05–p95; alto si se usó p95; bajo si se usó p05.",
+              "enum": [null, "alto", "bajo"]
+            }
+          }
+        },
+        "costos_fuente": { "description": "Campo fuente de products.json (p. ej. supuesto o entrevista).", "type": "string", "minLength": 1 },
+        "motivos": {
+          "description": "Se copian tal cual del pronóstico (ver prediction.schema.json).",
+          "type": "array",
+          "items": { "$ref": "prediction.schema.json#/$defs/motivo" }
+        }
+      }
+    }
+  }
+}

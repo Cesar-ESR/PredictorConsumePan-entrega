@@ -1,0 +1,1356 @@
+{
+ "fecha": "2026-12-15",
+ "panaderia_id": "demo-001",
+ "historial": [
+  {
+   "fecha": "2026-11-10",
+   "producto_id": "bolillo",
+   "piezas": 153.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 107.0
+  },
+  {
+   "fecha": "2026-11-10",
+   "producto_id": "concha",
+   "piezas": 40.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 28.0
+  },
+  {
+   "fecha": "2026-11-10",
+   "producto_id": "cuernito",
+   "piezas": 37.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 26.0
+  },
+  {
+   "fecha": "2026-11-10",
+   "producto_id": "dona",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-11-10",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-11-12",
+   "producto_id": "bolillo",
+   "piezas": 191.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 134.0
+  },
+  {
+   "fecha": "2026-11-12",
+   "producto_id": "concha",
+   "piezas": 38.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-11-12",
+   "producto_id": "cuernito",
+   "piezas": 48.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 12.02,
+   "tickets": 34.0
+  },
+  {
+   "fecha": "2026-11-12",
+   "producto_id": "dona",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-11-12",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-11-13",
+   "producto_id": "bolillo",
+   "piezas": 195.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 136.0
+  },
+  {
+   "fecha": "2026-11-13",
+   "producto_id": "concha",
+   "piezas": 38.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-11-13",
+   "producto_id": "cuernito",
+   "piezas": 39.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-11-13",
+   "producto_id": "dona",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-11-13",
+   "producto_id": "polvoron",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-11-14",
+   "producto_id": "bolillo",
+   "piezas": 207.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 145.0
+  },
+  {
+   "fecha": "2026-11-14",
+   "producto_id": "concha",
+   "piezas": 60.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 13.06,
+   "tickets": 42.0
+  },
+  {
+   "fecha": "2026-11-14",
+   "producto_id": "cuernito",
+   "piezas": 50.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 35.0
+  },
+  {
+   "fecha": "2026-11-14",
+   "producto_id": "dona",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-14",
+   "producto_id": "polvoron",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-15",
+   "producto_id": "bolillo",
+   "piezas": 255.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 178.0
+  },
+  {
+   "fecha": "2026-11-15",
+   "producto_id": "concha",
+   "piezas": 69.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 13.77,
+   "tickets": 48.0
+  },
+  {
+   "fecha": "2026-11-15",
+   "producto_id": "cuernito",
+   "piezas": 86.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 60.0
+  },
+  {
+   "fecha": "2026-11-15",
+   "producto_id": "dona",
+   "piezas": 14.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 10.0
+  },
+  {
+   "fecha": "2026-11-15",
+   "producto_id": "polvoron",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-16",
+   "producto_id": "bolillo",
+   "piezas": 167.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 117.0
+  },
+  {
+   "fecha": "2026-11-16",
+   "producto_id": "concha",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-11-16",
+   "producto_id": "cuernito",
+   "piezas": 50.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 35.0
+  },
+  {
+   "fecha": "2026-11-16",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-16",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-17",
+   "producto_id": "bolillo",
+   "piezas": 120.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 84.0
+  },
+  {
+   "fecha": "2026-11-17",
+   "producto_id": "concha",
+   "piezas": 43.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 30.0
+  },
+  {
+   "fecha": "2026-11-17",
+   "producto_id": "cuernito",
+   "piezas": 39.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-11-17",
+   "producto_id": "dona",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-17",
+   "producto_id": "polvoron",
+   "piezas": 5.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-11-19",
+   "producto_id": "bolillo",
+   "piezas": 164.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 115.0
+  },
+  {
+   "fecha": "2026-11-19",
+   "producto_id": "concha",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 14.27,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-11-19",
+   "producto_id": "cuernito",
+   "piezas": 45.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-11-19",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-11-19",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-11-20",
+   "producto_id": "bolillo",
+   "piezas": 184.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 129.0
+  },
+  {
+   "fecha": "2026-11-20",
+   "producto_id": "concha",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 12.76,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-11-20",
+   "producto_id": "cuernito",
+   "piezas": 47.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 33.0
+  },
+  {
+   "fecha": "2026-11-20",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-11-20",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-21",
+   "producto_id": "bolillo",
+   "piezas": 205.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 144.0
+  },
+  {
+   "fecha": "2026-11-21",
+   "producto_id": "concha",
+   "piezas": 54.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 38.0
+  },
+  {
+   "fecha": "2026-11-21",
+   "producto_id": "cuernito",
+   "piezas": 53.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 37.0
+  },
+  {
+   "fecha": "2026-11-21",
+   "producto_id": "dona",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-21",
+   "producto_id": "polvoron",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-11-22",
+   "producto_id": "bolillo",
+   "piezas": 303.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 212.0
+  },
+  {
+   "fecha": "2026-11-22",
+   "producto_id": "concha",
+   "piezas": 70.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 49.0
+  },
+  {
+   "fecha": "2026-11-22",
+   "producto_id": "cuernito",
+   "piezas": 78.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 14.71,
+   "tickets": 55.0
+  },
+  {
+   "fecha": "2026-11-22",
+   "producto_id": "dona",
+   "piezas": 14.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 10.0
+  },
+  {
+   "fecha": "2026-11-22",
+   "producto_id": "polvoron",
+   "piezas": 11.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-23",
+   "producto_id": "bolillo",
+   "piezas": 177.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 124.0
+  },
+  {
+   "fecha": "2026-11-23",
+   "producto_id": "concha",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-11-23",
+   "producto_id": "cuernito",
+   "piezas": 50.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 35.0
+  },
+  {
+   "fecha": "2026-11-23",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-11-23",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-24",
+   "producto_id": "bolillo",
+   "piezas": 152.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 106.0
+  },
+  {
+   "fecha": "2026-11-24",
+   "producto_id": "concha",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-11-24",
+   "producto_id": "cuernito",
+   "piezas": 49.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 34.0
+  },
+  {
+   "fecha": "2026-11-24",
+   "producto_id": "dona",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-24",
+   "producto_id": "polvoron",
+   "piezas": 5.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-11-26",
+   "producto_id": "bolillo",
+   "piezas": 169.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 118.0
+  },
+  {
+   "fecha": "2026-11-26",
+   "producto_id": "concha",
+   "piezas": 31.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 22.0
+  },
+  {
+   "fecha": "2026-11-26",
+   "producto_id": "cuernito",
+   "piezas": 43.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 30.0
+  },
+  {
+   "fecha": "2026-11-26",
+   "producto_id": "dona",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-26",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-27",
+   "producto_id": "bolillo",
+   "piezas": 162.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 113.0
+  },
+  {
+   "fecha": "2026-11-27",
+   "producto_id": "concha",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-11-27",
+   "producto_id": "cuernito",
+   "piezas": 53.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 37.0
+  },
+  {
+   "fecha": "2026-11-27",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-27",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-28",
+   "producto_id": "bolillo",
+   "piezas": 245.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 172.0
+  },
+  {
+   "fecha": "2026-11-28",
+   "producto_id": "concha",
+   "piezas": 53.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 14.01,
+   "tickets": 37.0
+  },
+  {
+   "fecha": "2026-11-28",
+   "producto_id": "cuernito",
+   "piezas": 59.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 12.68,
+   "tickets": 41.0
+  },
+  {
+   "fecha": "2026-11-28",
+   "producto_id": "dona",
+   "piezas": 13.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 9.0
+  },
+  {
+   "fecha": "2026-11-28",
+   "producto_id": "polvoron",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "producto_id": "bolillo",
+   "piezas": 290.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 203.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "producto_id": "concha",
+   "piezas": 69.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 48.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "producto_id": "cuernito",
+   "piezas": 68.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 11.79,
+   "tickets": 48.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "producto_id": "dona",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-29",
+   "producto_id": "polvoron",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "producto_id": "bolillo",
+   "piezas": 142.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 99.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "producto_id": "concha",
+   "piezas": 49.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 34.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "producto_id": "cuernito",
+   "piezas": 55.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 14.81,
+   "tickets": 38.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-11-30",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-01",
+   "producto_id": "bolillo",
+   "piezas": 152.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 106.0
+  },
+  {
+   "fecha": "2026-12-01",
+   "producto_id": "concha",
+   "piezas": 37.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 26.0
+  },
+  {
+   "fecha": "2026-12-01",
+   "producto_id": "cuernito",
+   "piezas": 37.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 26.0
+  },
+  {
+   "fecha": "2026-12-01",
+   "producto_id": "dona",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-12-01",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-12-03",
+   "producto_id": "bolillo",
+   "piezas": 145.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 102.0
+  },
+  {
+   "fecha": "2026-12-03",
+   "producto_id": "concha",
+   "piezas": 37.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 12.72,
+   "tickets": 26.0
+  },
+  {
+   "fecha": "2026-12-03",
+   "producto_id": "cuernito",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-12-03",
+   "producto_id": "dona",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-03",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-12-04",
+   "producto_id": "bolillo",
+   "piezas": 173.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 121.0
+  },
+  {
+   "fecha": "2026-12-04",
+   "producto_id": "concha",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-12-04",
+   "producto_id": "cuernito",
+   "piezas": 59.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 41.0
+  },
+  {
+   "fecha": "2026-12-04",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-04",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-12-05",
+   "producto_id": "bolillo",
+   "piezas": 217.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 152.0
+  },
+  {
+   "fecha": "2026-12-05",
+   "producto_id": "concha",
+   "piezas": 67.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 47.0
+  },
+  {
+   "fecha": "2026-12-05",
+   "producto_id": "cuernito",
+   "piezas": 59.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 13.42,
+   "tickets": 41.0
+  },
+  {
+   "fecha": "2026-12-05",
+   "producto_id": "dona",
+   "piezas": 13.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 9.0
+  },
+  {
+   "fecha": "2026-12-05",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "producto_id": "bolillo",
+   "piezas": 283.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 198.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "producto_id": "concha",
+   "piezas": 69.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 48.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "producto_id": "cuernito",
+   "piezas": 84.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 59.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "producto_id": "dona",
+   "piezas": 14.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 10.0
+  },
+  {
+   "fecha": "2026-12-06",
+   "producto_id": "polvoron",
+   "piezas": 11.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-12-07",
+   "producto_id": "bolillo",
+   "piezas": 190.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 133.0
+  },
+  {
+   "fecha": "2026-12-07",
+   "producto_id": "concha",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-12-07",
+   "producto_id": "cuernito",
+   "piezas": 43.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 30.0
+  },
+  {
+   "fecha": "2026-12-07",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-12-07",
+   "producto_id": "polvoron",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "producto_id": "bolillo",
+   "piezas": 159.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 111.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "producto_id": "concha",
+   "piezas": 38.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "producto_id": "cuernito",
+   "piezas": 39.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 11.12,
+   "tickets": 27.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "producto_id": "dona",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-12-08",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  },
+  {
+   "fecha": "2026-12-10",
+   "producto_id": "bolillo",
+   "piezas": 187.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 131.0
+  },
+  {
+   "fecha": "2026-12-10",
+   "producto_id": "concha",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-12-10",
+   "producto_id": "cuernito",
+   "piezas": 42.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 29.0
+  },
+  {
+   "fecha": "2026-12-10",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-10",
+   "producto_id": "polvoron",
+   "piezas": 7.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 5.0
+  },
+  {
+   "fecha": "2026-12-11",
+   "producto_id": "bolillo",
+   "piezas": 177.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 124.0
+  },
+  {
+   "fecha": "2026-12-11",
+   "producto_id": "concha",
+   "piezas": 48.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 34.0
+  },
+  {
+   "fecha": "2026-12-11",
+   "producto_id": "cuernito",
+   "piezas": 55.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 38.0
+  },
+  {
+   "fecha": "2026-12-11",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-11",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-12",
+   "producto_id": "bolillo",
+   "piezas": 207.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 145.0
+  },
+  {
+   "fecha": "2026-12-12",
+   "producto_id": "concha",
+   "piezas": 63.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 14.21,
+   "tickets": 44.0
+  },
+  {
+   "fecha": "2026-12-12",
+   "producto_id": "cuernito",
+   "piezas": 76.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 53.0
+  },
+  {
+   "fecha": "2026-12-12",
+   "producto_id": "dona",
+   "piezas": 10.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 7.0
+  },
+  {
+   "fecha": "2026-12-12",
+   "producto_id": "polvoron",
+   "piezas": 8.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-13",
+   "producto_id": "bolillo",
+   "piezas": 306.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 214.0
+  },
+  {
+   "fecha": "2026-12-13",
+   "producto_id": "concha",
+   "piezas": 67.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 47.0
+  },
+  {
+   "fecha": "2026-12-13",
+   "producto_id": "cuernito",
+   "piezas": 85.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 59.0
+  },
+  {
+   "fecha": "2026-12-13",
+   "producto_id": "dona",
+   "piezas": 12.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-12-13",
+   "producto_id": "polvoron",
+   "piezas": 11.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 13.0,
+   "hora_ultima_venta": 12.9,
+   "tickets": 8.0
+  },
+  {
+   "fecha": "2026-12-14",
+   "producto_id": "bolillo",
+   "piezas": 181.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 127.0
+  },
+  {
+   "fecha": "2026-12-14",
+   "producto_id": "concha",
+   "piezas": 44.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-12-14",
+   "producto_id": "cuernito",
+   "piezas": 45.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 31.0
+  },
+  {
+   "fecha": "2026-12-14",
+   "producto_id": "dona",
+   "piezas": 9.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 6.0
+  },
+  {
+   "fecha": "2026-12-14",
+   "producto_id": "polvoron",
+   "piezas": 6.0,
+   "hora_apertura": 7.0,
+   "hora_cierre": 19.0,
+   "hora_ultima_venta": 18.8,
+   "tickets": 4.0
+  }
+ ]
+}
